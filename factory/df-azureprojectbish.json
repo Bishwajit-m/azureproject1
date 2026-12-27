@@ -1,0 +1,16 @@
+{
+	"name": "df-azureprojectbish",
+	"properties": {
+		"trustModeClaimForMi": {
+			"value": "Disabled",
+			"editable": true,
+			"isExplicitlySet": false
+		}
+	},
+	"location": "eastus",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "7a216f0d-8e0a-4a12-95bf-f92d5c830521",
+		"tenantId": "2224ab63-77e9-40c9-9c56-cc572fffff56"
+	}
+}
